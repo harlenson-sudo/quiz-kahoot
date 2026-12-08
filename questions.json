@@ -1,137 +1,137 @@
 [
   {
-    "pergunta": "João trabalhou como empregado na mesma empresa por 11 anos, pagando 132 contribuições mensais seguidas, sem nenhuma interrupção que o fizesse perder a qualidade de segurado. Foi demitido sem justa causa, não arranjou novo emprego e comprovou a situação de desemprego no registro do órgão próprio do Ministério do Trabalho.\n\nAssertiva: Nesse caso, João manterá a qualidade de segurado, sem pagar contribuições, por até 36 meses após parar de contribuir, além do prazo extra previsto na legislação de custeio.",
+    "pergunta": "A Lei Eloy Chaves, de 1923, é referência no estudo da evolução da previdência social brasileira. Essa norma determinou a criação de caixas de aposentadoria e pensões organizadas por categoria profissional, em âmbito nacional, e não por empresa.",
+    "opcoes": [
+      "CERTO",
+      "ERRADO"
+    ],
+    "correta": 1,
+    "tempo": 60
+  },
+  {
+    "pergunta": "Carlos nunca contribuiu para a seguridade social e precisa de atendimento médico em hospital público. Nessa situação, a falta de contribuição não impede o atendimento, pois o caráter contributivo é próprio da previdência social, e não da saúde.",
     "opcoes": [
       "CERTO",
       "ERRADO"
     ],
     "correta": 0,
-    "tempo": 90
+    "tempo": 60
   },
   {
-    "pergunta": "Maria foi contratada como empregada há três meses. Num fim de semana, sofreu um acidente de moto num passeio de lazer, sem nenhuma relação com o trabalho, e ficou incapaz para o trabalho por 60 dias.\n\nAssertiva: Maria não terá direito ao auxílio por incapacidade temporária, porque não cumpriu a carência mínima de 12 contribuições mensais exigida para esse benefício.",
-    "opcoes": [
-      "CERTO",
-      "ERRADO"
-    ],
-    "correta": 1,
-    "tempo": 90
-  },
-  {
-    "pergunta": "Pedro, segurado do RGPS, morreu em 2025 e não era aposentado. Deixou como dependentes a esposa e dois filhos de 10 e 14 anos, nenhum deles inválido ou com deficiência.\n\nAssertiva: O valor total da pensão por morte será de 80% do valor da aposentadoria a que Pedro teria direito se fosse aposentado por incapacidade permanente na data do óbito.",
+    "pergunta": "O salário-família é pago apenas aos segurados de baixa renda que atendam aos requisitos legais. Essa restrição é compatível com o princípio da seletividade e distributividade na prestação dos benefícios e serviços.",
     "opcoes": [
       "CERTO",
       "ERRADO"
     ],
     "correta": 0,
-    "tempo": 90
+    "tempo": 60
   },
   {
-    "pergunta": "Uma pensão por morte concedida em 2022 é dividida entre a viúva e dois filhos. Quando o filho mais velho completa 21 anos, sem ser inválido nem ter deficiência, sua cota é encerrada.\n\nAssertiva: A cota do filho que completou 21 anos será revertida para os demais dependentes, e o valor total da pensão continuará o mesmo.",
+    "pergunta": "Determinada lei aumentou o valor de um benefício já existente da seguridade social, sem indicar a fonte de custeio total. Nessa situação, não há ofensa à Constituição Federal, pois a exigência de prévia fonte de custeio se aplica somente à criação de novos benefícios.",
     "opcoes": [
       "CERTO",
       "ERRADO"
     ],
     "correta": 1,
-    "tempo": 90
+    "tempo": 60
   },
   {
-    "pergunta": "Roberto contribuía para o RGPS havia 15 anos. Casou-se com Lúcia e, um ano e seis meses depois, morreu de câncer. Na data do óbito, Lúcia tinha 46 anos.\n\nAssertiva: Como Lúcia tinha mais de 45 anos na data do óbito, a pensão por morte será vitalícia.",
-    "opcoes": [
-      "CERTO",
-      "ERRADO"
-    ],
-    "correta": 1,
-    "tempo": 90
-  },
-  {
-    "pergunta": "Ana se inscreveu no RGPS como segurada facultativa e pagou apenas três contribuições mensais em dia. Logo depois, deu à luz o primeiro filho e pediu o salário-maternidade.\n\nAssertiva: De acordo com o entendimento atual do STF, o pedido deve ser negado, porque a segurada facultativa precisa ter pago pelo menos 10 contribuições mensais para receber o salário-maternidade.",
-    "opcoes": [
-      "CERTO",
-      "ERRADO"
-    ],
-    "correta": 1,
-    "tempo": 90
-  },
-  {
-    "pergunta": "José é agricultor e trabalha com a família em regime de economia familiar, numa pequena propriedade rural. No ano civil de 2025, trabalhou 100 dias, de forma intercalada, como empregado numa agroindústria da região.\n\nAssertiva: Mesmo tendo exercido essa atividade remunerada, José continua enquadrado como segurado especial.",
+    "pergunta": "João, aposentado pelo Regime Geral de Previdência Social (RGPS), voltou a trabalhar como empregado, com carteira assinada, em uma padaria. Nessa situação, João é segurado obrigatório em relação a essa atividade e está sujeito à contribuição previdenciária.",
     "opcoes": [
       "CERTO",
       "ERRADO"
     ],
     "correta": 0,
-    "tempo": 90
+    "tempo": 60
   },
   {
-    "pergunta": "Carlos se filiou ao RGPS pela primeira vez em março de 2021. Em 2026, ao completar 65 anos, já tinha 17 anos de contribuição e pediu a aposentadoria programada.\n\nAssertiva: Carlos tem direito à aposentadoria, porque cumpriu a idade mínima e tem mais de 15 anos de contribuição.",
-    "opcoes": [
-      "CERTO",
-      "ERRADO"
-    ],
-    "correta": 1,
-    "tempo": 90
-  },
-  {
-    "pergunta": "Sandra se filiou ao RGPS depois da EC n.º 103/2019. Pediu a aposentadoria programada aos 62 anos, com 25 anos de tempo de contribuição.\n\nAssertiva: A renda mensal inicial de Sandra será de 80% da média aritmética dos salários de contribuição.",
+    "pergunta": "Helena, segurada do RGPS, detém a guarda judicial de Lucas, de 8 anos de idade, que não possui condições suficientes para o próprio sustento e educação. Nessa situação, mediante declaração da segurada, Lucas equipara-se a filho para fins previdenciários.",
     "opcoes": [
       "CERTO",
       "ERRADO"
     ],
     "correta": 0,
-    "tempo": 90
+    "tempo": 60
   },
   {
-    "pergunta": "Em 13/11/2019, Marcos tinha 58 anos de idade e 32 anos de contribuição. Ele quer se aposentar pela regra de transição do pedágio de 100%.\n\nAssertiva: Marcos poderá se aposentar quando tiver, ao mesmo tempo, 60 anos de idade e 38 anos de contribuição, e o benefício será de 100% da média dos salários de contribuição.",
+    "pergunta": "Marcos trabalhou como empregado por 15 anos, com contribuições mensais ininterruptas, até ser dispensado sem justa causa. Sua situação de desemprego foi registrada no órgão competente. Nesse caso, Marcos poderá manter a qualidade de segurado por até 36 meses após a cessação das contribuições, ainda que não volte a contribuir nesse período.",
     "opcoes": [
       "CERTO",
       "ERRADO"
     ],
     "correta": 0,
-    "tempo": 90
+    "tempo": 60
   },
   {
-    "pergunta": "Helena é aposentada por idade pelo RGPS. O marido dela, também segurado do RGPS, morreu, e ela pediu a pensão por morte.\n\nAssertiva: Como a legislação proíbe acumular benefícios no RGPS, Helena terá de escolher entre manter a aposentadoria ou receber a pensão por morte.",
+    "pergunta": "Júlia, empregada há três meses em seu primeiro emprego, sofreu um acidente doméstico e ficou temporariamente incapaz para o trabalho por 60 dias. Nessa situação, Júlia não terá direito ao auxílio por incapacidade temporária, por não ter cumprido a carência de 12 contribuições mensais.",
     "opcoes": [
       "CERTO",
       "ERRADO"
     ],
     "correta": 1,
-    "tempo": 90
+    "tempo": 60
   },
   {
-    "pergunta": "Felipe é motorista de aplicativo e contribui para o RGPS como contribuinte individual. Sofreu um acidente de trânsito e, depois que as lesões se consolidaram, ficou com uma sequela permanente que reduz sua capacidade para o trabalho que fazia habitualmente.\n\nAssertiva: Felipe não terá direito ao auxílio-acidente, porque esse benefício não é devido ao contribuinte individual.",
+    "pergunta": "Beatriz, contribuinte individual e segurada do RGPS, deu à luz em 2026, após ter recolhido regularmente quatro contribuições mensais. Nessa situação, conforme o entendimento do Supremo Tribunal Federal (STF), a concessão do salário-maternidade a Beatriz não depende do cumprimento de carência.",
     "opcoes": [
       "CERTO",
       "ERRADO"
     ],
     "correta": 0,
-    "tempo": 90
+    "tempo": 60
   },
   {
-    "pergunta": "Lucas, segurado do RGPS, era solteiro, não tinha filhos nem companheira e morreu. Vivia com a mãe, que dependia economicamente dele, e com um irmão maior de idade e inválido.\n\nAssertiva: A mãe e o irmão inválido de Lucas dividirão a pensão por morte em partes iguais, porque ambos são dependentes previstos em lei.",
+    "pergunta": "Roberto filiou-se ao RGPS em 2021 e sempre exerceu atividade urbana comum, sem direito a regras diferenciadas de aposentadoria. Nessa situação, conforme as regras vigentes, Roberto poderá obter a aposentadoria programada aos 65 anos de idade, desde que comprove, no mínimo, 15 anos de contribuição.",
     "opcoes": [
       "CERTO",
       "ERRADO"
     ],
     "correta": 1,
-    "tempo": 90
+    "tempo": 60
   },
   {
-    "pergunta": "Sebastião, de 70 anos, recebia o benefício de prestação continuada (BPC) para pessoa idosa, previsto na Lei n.º 8.742/1993, e morreu. A esposa dele pediu pensão por morte ao INSS com base nesse benefício.\n\nAssertiva: O pedido deve ser negado, porque o BPC é intransferível e não gera direito a pensão por morte para os dependentes.",
+    "pergunta": "Segundo a regra geral de cálculo estabelecida pela Emenda Constitucional nº 103/2019, a média utilizada na apuração das aposentadorias do RGPS considera apenas os 80% maiores salários de contribuição do segurado.",
+    "opcoes": [
+      "CERTO",
+      "ERRADO"
+    ],
+    "correta": 1,
+    "tempo": 60
+  },
+  {
+    "pergunta": "Antônio, segurado empregado com 10 anos de contribuição, sofreu acidente de trabalho em 2025 e, em razão dele, foi aposentado por incapacidade permanente. Nessa situação, a renda mensal inicial do benefício deve corresponder a 100% da média dos salários de contribuição, apurada na forma da Emenda Constitucional nº 103/2019.",
     "opcoes": [
       "CERTO",
       "ERRADO"
     ],
     "correta": 0,
-    "tempo": 90
+    "tempo": 60
   },
   {
-    "pergunta": "Rafael é servidor público estadual titular de cargo efetivo e está vinculado ao regime próprio de previdência social (RPPS) do estado. Querendo um benefício extra, pediu para se inscrever no RGPS como segurado facultativo.\n\nAssertiva: A inscrição é possível, porque a filiação como facultativo é uma escolha de qualquer pessoa com mais de 16 anos que não exerça atividade de filiação obrigatória ao RGPS.",
+    "pergunta": "Após o falecimento de um segurado do RGPS, ocorrido em 2025, a pensão por morte foi concedida à viúva e ao único filho do casal, ambos sem invalidez ou deficiência. Nessa situação, conforme a Emenda Constitucional nº 103/2019, quando o filho perder a qualidade de dependente, a cota individual de 10% a ele correspondente será revertida à viúva.",
     "opcoes": [
       "CERTO",
       "ERRADO"
     ],
     "correta": 1,
-    "tempo": 90
+    "tempo": 60
+  },
+  {
+    "pergunta": "O auxílio-reclusão é benefício previdenciário devido ao próprio segurado de baixa renda recolhido à prisão em regime fechado, com a finalidade de substituir a remuneração que ele deixou de receber.",
+    "opcoes": [
+      "CERTO",
+      "ERRADO"
+    ],
+    "correta": 1,
+    "tempo": 60
+  },
+  {
+    "pergunta": "Pedro, segurado empregado, sofreu um acidente que lhe deixou sequelas definitivas, com redução da capacidade para o trabalho que habitualmente exercia. Por isso, passou a receber auxílio-acidente. Nessa situação, o retorno de Pedro ao trabalho, com recebimento de salário, não impede a manutenção do benefício.",
+    "opcoes": [
+      "CERTO",
+      "ERRADO"
+    ],
+    "correta": 0,
+    "tempo": 60
   }
 ]
