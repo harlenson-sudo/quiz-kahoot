@@ -1,0 +1,137 @@
+[
+  {
+    "pergunta": "A Lei Eloy Chaves, de 1923, é referência no estudo da evolução da previdência social brasileira. Essa norma determinou a criação de caixas de aposentadoria e pensões organizadas por categoria profissional, em âmbito nacional, e não por empresa.",
+    "opcoes": [
+      "CERTO",
+      "ERRADO"
+    ],
+    "correta": 1,
+    "tempo": 60
+  },
+  {
+    "pergunta": "Carlos nunca contribuiu para a seguridade social e precisa de atendimento médico em hospital público. Nessa situação, a falta de contribuição não impede o atendimento, pois o caráter contributivo é próprio da previdência social, e não da saúde.",
+    "opcoes": [
+      "CERTO",
+      "ERRADO"
+    ],
+    "correta": 0,
+    "tempo": 60
+  },
+  {
+    "pergunta": "O salário-família é pago apenas aos segurados de baixa renda que atendam aos requisitos legais. Essa restrição é compatível com o princípio da seletividade e distributividade na prestação dos benefícios e serviços.",
+    "opcoes": [
+      "CERTO",
+      "ERRADO"
+    ],
+    "correta": 0,
+    "tempo": 60
+  },
+  {
+    "pergunta": "Determinada lei aumentou o valor de um benefício já existente da seguridade social, sem indicar a fonte de custeio total. Nessa situação, não há ofensa à Constituição Federal, pois a exigência de prévia fonte de custeio se aplica somente à criação de novos benefícios.",
+    "opcoes": [
+      "CERTO",
+      "ERRADO"
+    ],
+    "correta": 1,
+    "tempo": 60
+  },
+  {
+    "pergunta": "João, aposentado pelo Regime Geral de Previdência Social (RGPS), voltou a trabalhar como empregado, com carteira assinada, em uma padaria. Nessa situação, João é segurado obrigatório em relação a essa atividade e está sujeito à contribuição previdenciária.",
+    "opcoes": [
+      "CERTO",
+      "ERRADO"
+    ],
+    "correta": 0,
+    "tempo": 60
+  },
+  {
+    "pergunta": "Helena, segurada do RGPS, detém a guarda judicial de Lucas, de 8 anos de idade, que não possui condições suficientes para o próprio sustento e educação. Nessa situação, mediante declaração da segurada, Lucas equipara-se a filho para fins previdenciários.",
+    "opcoes": [
+      "CERTO",
+      "ERRADO"
+    ],
+    "correta": 0,
+    "tempo": 60
+  },
+  {
+    "pergunta": "Marcos trabalhou como empregado por 15 anos, com contribuições mensais ininterruptas, até ser dispensado sem justa causa. Sua situação de desemprego foi registrada no órgão competente. Nesse caso, Marcos poderá manter a qualidade de segurado por até 36 meses após a cessação das contribuições, ainda que não volte a contribuir nesse período.",
+    "opcoes": [
+      "CERTO",
+      "ERRADO"
+    ],
+    "correta": 0,
+    "tempo": 60
+  },
+  {
+    "pergunta": "Júlia, empregada há três meses em seu primeiro emprego, sofreu um acidente doméstico e ficou temporariamente incapaz para o trabalho por 60 dias. Nessa situação, Júlia não terá direito ao auxílio por incapacidade temporária, por não ter cumprido a carência de 12 contribuições mensais.",
+    "opcoes": [
+      "CERTO",
+      "ERRADO"
+    ],
+    "correta": 1,
+    "tempo": 60
+  },
+  {
+    "pergunta": "Beatriz, contribuinte individual e segurada do RGPS, deu à luz em 2026, após ter recolhido regularmente quatro contribuições mensais. Nessa situação, conforme o entendimento do Supremo Tribunal Federal (STF), a concessão do salário-maternidade a Beatriz não depende do cumprimento de carência.",
+    "opcoes": [
+      "CERTO",
+      "ERRADO"
+    ],
+    "correta": 0,
+    "tempo": 60
+  },
+  {
+    "pergunta": "Roberto filiou-se ao RGPS em 2021 e sempre exerceu atividade urbana comum, sem direito a regras diferenciadas de aposentadoria. Nessa situação, conforme as regras vigentes, Roberto poderá obter a aposentadoria programada aos 65 anos de idade, desde que comprove, no mínimo, 15 anos de contribuição.",
+    "opcoes": [
+      "CERTO",
+      "ERRADO"
+    ],
+    "correta": 1,
+    "tempo": 60
+  },
+  {
+    "pergunta": "Segundo a regra geral de cálculo estabelecida pela Emenda Constitucional nº 103/2019, a média utilizada na apuração das aposentadorias do RGPS considera apenas os 80% maiores salários de contribuição do segurado.",
+    "opcoes": [
+      "CERTO",
+      "ERRADO"
+    ],
+    "correta": 1,
+    "tempo": 60
+  },
+  {
+    "pergunta": "Antônio, segurado empregado com 10 anos de contribuição, sofreu acidente de trabalho em 2025 e, em razão dele, foi aposentado por incapacidade permanente. Nessa situação, a renda mensal inicial do benefício deve corresponder a 100% da média dos salários de contribuição, apurada na forma da Emenda Constitucional nº 103/2019.",
+    "opcoes": [
+      "CERTO",
+      "ERRADO"
+    ],
+    "correta": 0,
+    "tempo": 60
+  },
+  {
+    "pergunta": "Após o falecimento de um segurado do RGPS, ocorrido em 2025, a pensão por morte foi concedida à viúva e ao único filho do casal, ambos sem invalidez ou deficiência. Nessa situação, conforme a Emenda Constitucional nº 103/2019, quando o filho perder a qualidade de dependente, a cota individual de 10% a ele correspondente será revertida à viúva.",
+    "opcoes": [
+      "CERTO",
+      "ERRADO"
+    ],
+    "correta": 1,
+    "tempo": 60
+  },
+  {
+    "pergunta": "O auxílio-reclusão é benefício previdenciário devido ao próprio segurado de baixa renda recolhido à prisão em regime fechado, com a finalidade de substituir a remuneração que ele deixou de receber.",
+    "opcoes": [
+      "CERTO",
+      "ERRADO"
+    ],
+    "correta": 1,
+    "tempo": 60
+  },
+  {
+    "pergunta": "Pedro, segurado empregado, sofreu um acidente que lhe deixou sequelas definitivas, com redução da capacidade para o trabalho que habitualmente exercia. Por isso, passou a receber auxílio-acidente. Nessa situação, o retorno de Pedro ao trabalho, com recebimento de salário, não impede a manutenção do benefício.",
+    "opcoes": [
+      "CERTO",
+      "ERRADO"
+    ],
+    "correta": 0,
+    "tempo": 60
+  }
+]
